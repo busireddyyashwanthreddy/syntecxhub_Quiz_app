@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Front End Development Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="main-content">
+        <div id="quiz" class="quiz-content">
+          <h1>Front End Development Quiz</h1>
+
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text" id="progressText">0%</div>
+          </div>
+
+          <div class="question-header" id="questionNumber">Question 1/10:</div>
+
+          <div class="question-text" id="questionText"></div>
+
+          <div class="options" id="options"></div>
+
+          <div class="buttons">
+            <button
+              class="btn-previous"
+              id="prevBtn"
+              onclick="previousQuestion()"
+            >
+              Previous
+            </button>
+            <button class="btn-submit" id="submitBtn" onclick="handleSubmit()">
+              Submit
+            </button>
+          </div>
+        </div>
+
+        <div id="result" class="result-container hidden">
+          <div class="result-icon" id="resultIcon"></div>
+          <div class="result-title">Quiz Complete!</div>
+          <div class="result-score" id="resultScore"></div>
+          <div class="result-message" id="resultMessage"></div>
+          <button class="btn-submit" onclick="restartQuiz()">
+            Restart Quiz
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar">
+        <div class="score-card">
+          <div class="score-percentage" id="scorePercentage">0%</div>
+          <div class="score-text">
+            You got <span id="scoreCount">0</span> answers correct
+          </div>
+        </div>
+
+        <div class="question-list" id="questionList"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
